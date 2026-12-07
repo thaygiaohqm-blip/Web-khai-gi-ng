@@ -10,7 +10,16 @@ window.KG = {
     {name:"Ngọc Tâm", role:"Phó điều phối chung"},
     {name:"Hà Như Quỳnh", role:"Trợ lý phó điều phối chung"}
   ],
-  values: ["Nhiệt tình","Năng nổ","Tôn trọng giáo viên","Nghiêm túc","Chăm chỉ","Tích cực","Học hỏi"],
+  values: ["Nhiệt tình","Tôn trọng giáo viên","Chăm chỉ","Tích cực","Ham học hỏi"],
+  rules: [
+    "Học viên chỉ được nghỉ tối đa 5 buổi trong toàn khóa, hoặc nghỉ 1 lần 3 buổi liên tiếp. Nếu vi phạm sẽ tự động bị rời khỏi lớp học, cả trên nhóm Messenger và trên web ankipan.",
+    "Khóa học không ghi hình lại. Học viên cần tham gia đầy đủ các buổi học; nếu lỡ nghỉ, hãy liên hệ trợ giảng để chủ động xem lại bài."
+  ],
+  tools: [
+    {name:"ankipan.net", url:"https://ankipan.net", desc:"Từ điển điện tử tra cứu tiếng Nhật và là không gian lớp học: đăng ký lớp, theo dõi lịch học, nội dung từng buổi."},
+    {name:"superhonki.com", url:"https://www.superhonki.com", desc:"Các gói học và ôn kiến thức: từ vựng, Kanji, ngữ pháp, đề thi JLPT các năm, trò chơi ôn tập."},
+    {name:"Nhóm Facebook Cống hiến", url:"https://www.facebook.com/groups/dayconghien", desc:"Nơi giáo viên và toàn thể học viên đăng câu hỏi, thảo luận và hỗ trợ lẫn nhau trong suốt khóa học."}
+  ],
   funds: [
     {name:"Quỹ “Vì người nghèo” (Ủy ban Trung ương MTTQ Việt Nam)", for:"Hỗ trợ hộ nghèo, hộ cận nghèo; xóa nhà tạm, nhà dột nát; sinh kế", acc:"Agribank: 1303 9997 89999 · MB Bank: 2025", owner:"Quỹ “Vì người nghèo” Trung ương – UB TW MTTQ Việt Nam"},
     {name:"Hội Chữ thập đỏ Việt Nam", for:"Cứu trợ khẩn cấp thiên tai; hỗ trợ nạn nhân da cam; người già neo đơn; bệnh nhân nghèo", acc:"MB Bank: 2022", owner:"Trung ương Hội Chữ thập đỏ Việt Nam"},

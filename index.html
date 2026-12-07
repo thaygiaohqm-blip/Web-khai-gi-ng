@@ -536,6 +536,18 @@
   .charity li{background:rgba(255,255,255,.1);border-radius:12px;padding:.65rem .9rem;font-size:.92rem}.charity li b{color:#fff;display:block}
   .charity .btn{margin-top:1rem}
 
+  .kg-rules-box{margin-top:1rem;background:var(--maroon-100);border-left:5px solid var(--maroon-700);border-radius:12px;padding:1rem 1.2rem}
+  .kg-rules-box b{color:var(--maroon-700)}
+  .kg-rules-box ul{margin:.5rem 0 0;padding-left:1.2rem;list-style:disc;display:flex;flex-direction:column;gap:.4rem;font-size:.94rem}
+  .kg-tools{display:flex;flex-direction:column;gap:.6rem}
+  .kg-tools a{display:flex;flex-direction:column;text-decoration:none;background:var(--paper-alt);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem}
+  .kg-tools a b{color:var(--maroon-700)}.kg-tools a span{font-size:.9rem;color:var(--ink-soft)}
+  .kg-slide .kg-plan{margin-bottom:6px}.kg-slide .kg-plan div{padding:20px 30px}.kg-slide .kg-plan b{font-size:80px}
+  .kg-slide .kg-rules-box{padding:18px 28px;margin-top:4px}.kg-slide .kg-rules-box b{font-size:28px}.kg-slide .kg-rules-box ul{font-size:25px;gap:8px}
+  .kg-slide .kg-tools{gap:18px}.kg-slide .kg-tools a{padding:20px 28px;border-left:8px solid var(--gold)}.kg-slide .kg-tools a b{font-size:36px}.kg-slide .kg-tools a span{font-size:26px}
+
+  .kg-slide .kg-rules.kg-rules-big{font-size:40px;line-height:1.45;gap:40px;margin-top:20px}.kg-slide .kg-rules-big li{padding-left:50px;background:var(--card);border:1px solid var(--line);border-left:10px solid var(--maroon-700);border-radius:18px;padding:28px 36px 28px 60px}.kg-slide .kg-rules-big li::before{left:26px;top:1.15em;width:16px;height:16px}
+
   /* ---- Trình chiếu ---- */
   .kg-noscroll{overflow:hidden}
   #kgDeck{position:fixed;inset:0;z-index:200;background:#1a080f}
@@ -758,14 +770,14 @@
 
       <div class="kg-grid2" style="margin-top:2rem;">
         <div class="kg-box">
-          <span class="tag maroon" style="align-self:flex-start;">Cộng đồng hỗ trợ học tập</span>
-          <h3>Học cùng nhau, không ai bị bỏ lại</h3>
-          <p class="kg-p">Mọi câu hỏi và chủ đề cần thảo luận được đăng lên nhóm Facebook chung của dự án, nơi có đầy đủ giáo viên và toàn thể học viên cùng trao đổi, hỗ trợ lẫn nhau. Mỗi lớp còn có nhóm Messenger riêng để nhận thông báo, link học và bài tập.</p>
-          <div><a class="btn btn-ghost" href="https://www.facebook.com/groups/dayconghien" target="_blank" rel="noopener">Nhóm Facebook Cống hiến ↗</a></div>
+          <span class="tag maroon" style="align-self:flex-start;">Công cụ hỗ trợ học tập</span>
+          <h3>Học trên lớp, ôn mỗi ngày, hỏi lúc nào cũng được</h3>
+          <div id="kgTools"></div>
+          <p class="kg-p">Mỗi lớp còn có nhóm Messenger riêng để nhận thông báo, link học và bài tập.</p>
         </div>
         <div class="kg-box">
           <span class="tag gold" style="align-self:flex-start;">Tinh thần đồng hành</span>
-          <h3>Bảy giá trị cùng mang theo suốt khóa học</h3>
+          <h3>Năm giá trị cùng mang theo suốt khóa học</h3>
           <div id="kgValues"></div>
           <p class="kg-p">Học trực tuyến qua Google Meet với một link cố định cho cả khóa. Tắt mic khi không phát biểu; muốn phát biểu hãy giơ tay và bật mic khi được giáo viên gọi tên.</p>
         </div>
