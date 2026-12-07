@@ -159,9 +159,9 @@
   .hamburger span::after{position:absolute;top:6px;}
   #mobileDrawer{display:none;}
 
-  nav.primary{gap:1.1rem;}
-  nav.primary a.link{font-size:.86rem;}
-  @media (max-width:1240px){
+  nav.primary{gap:1.4rem;}
+  nav.primary a.link{font-size:.9rem;}
+  @media (max-width:1040px){
     nav.primary{display:none;}
     .nav-ctas{display:none;}
     .hamburger{display:flex;}
@@ -491,6 +491,35 @@
   .kg-team td,.kg-team th{padding:.5rem .55rem}
   @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--ink-soft);font-size:.8rem}.stack td:empty{display:none}.kg-acc{white-space:normal}.kg-books div{grid-template-columns:1fr;gap:.1rem}.kg-facts{grid-template-columns:1fr}}
 
+  .cl-filters{display:flex;flex-direction:column;gap:.7rem;margin-bottom:1rem}
+  .cl-row{display:flex;flex-wrap:wrap;gap:.5rem}
+  .cl-chip{font:inherit;font-weight:700;font-size:.92rem;min-height:44px;padding:.5em 1.1em;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+  .cl-chip small{font-weight:600;color:var(--ink-soft);margin-left:.2em}
+  .cl-chip.is-on{background:var(--maroon-700);border-color:var(--maroon-700);color:#fff}.cl-chip.is-on small{color:rgba(255,255,255,.8)}
+  .cl-count{color:var(--ink-soft);font-size:.9rem;margin-bottom:1rem}
+  .cl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+  @media(max-width:900px){.cl-grid{grid-template-columns:1fr}}
+  .cl-card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--lvl);border-radius:14px;padding:1.2rem 1.3rem;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:.6rem}
+  .cl-card header{display:flex;align-items:center;gap:.7rem}.cl-card h3{font-size:1.2rem;flex:1}
+  .cl-st{font-size:.74rem;font-weight:800;padding:.3em .8em;border-radius:999px;background:var(--paper-alt);border:1px solid var(--line);color:var(--ink-soft);white-space:nowrap}
+  .cl-st.new{background:var(--maroon-100);color:var(--maroon-700);border-color:transparent}
+  .cl-meta{font-size:.9rem;color:var(--ink)}
+  .cl-team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem .9rem;border-top:1px solid var(--line);padding-top:.7rem}
+  .cl-t{display:flex;flex-direction:column;font-size:.88rem}.cl-t span{color:var(--ink-soft);font-size:.78rem}.cl-t em{font-style:normal;color:var(--ink-soft)}
+  @media(max-width:520px){.cl-team{grid-template-columns:1fr}}
+  .cl-home{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+  @media(max-width:760px){.cl-home{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .cl-lv{text-decoration:none;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--lvl);border-radius:14px;padding:1.1rem;display:flex;flex-direction:column;gap:.2rem;box-shadow:var(--shadow-sm)}
+  .cl-lv b{font-family:var(--font-display);font-size:1.15rem}.cl-lv span{color:var(--ink-soft);font-size:.88rem}
+  .cl-lv:hover{box-shadow:var(--shadow-md)}
+  .charity{background:linear-gradient(135deg,var(--maroon-700),var(--maroon-900));color:#fff;border-radius:20px;padding:clamp(1.5rem,3vw,2.4rem);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);margin-top:2rem}
+  @media(max-width:860px){.charity{grid-template-columns:1fr}}
+  .charity h3{color:#fff;font-size:clamp(1.3rem,2.4vw,1.7rem);margin:.4rem 0 .7rem}.charity p{color:rgba(255,255,255,.88)}
+  .charity .eyebrow{color:var(--sakura)}
+  .charity ul{display:flex;flex-direction:column;gap:.55rem}
+  .charity li{background:rgba(255,255,255,.1);border-radius:12px;padding:.65rem .9rem;font-size:.92rem}.charity li b{color:#fff;display:block}
+  .charity .btn{margin-top:1rem}
+
   /* ---- Trình chiếu ---- */
   .kg-noscroll{overflow:hidden}
   #kgDeck{position:fixed;inset:0;z-index:200;background:#1a080f}
@@ -561,28 +590,18 @@
     <nav class="primary" aria-label="Điều hướng chính">
       <a href="#home" class="link" data-nav="home">Trang chủ</a>
       <a href="#khai-giang" class="link" data-nav="khai-giang">Khai giảng 12/2026</a>
-      <a href="#courses" class="link" data-nav="courses">Khóa học</a>
       <a href="#classes" class="link" data-nav="classes">Lớp đã &amp; đang mở</a>
       <a href="#teachers" class="link" data-nav="teachers">Đội ngũ GV</a>
       <a href="#materials" class="link" data-nav="materials">Tài liệu</a>
       <a href="#about" class="link" data-nav="about">Giới thiệu</a>
     </nav>
-    <div class="nav-ctas">
-      <a href="#register-teacher" class="btn btn-outline" data-nav="register-teacher">GV đăng ký dạy</a>
-      <a href="#register-student" class="btn btn-primary" data-nav="register-student">Đăng ký học</a>
-    </div>
     <button class="hamburger" id="hamburgerBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileDrawer">
       <span></span>
     </button>
   </div>
   <div id="mobileDrawer">
-    <div class="nav-ctas">
-      <a href="#register-student" class="btn btn-primary btn-block" data-nav="register-student">Đăng ký học</a>
-      <a href="#register-teacher" class="btn btn-outline btn-block" data-nav="register-teacher">GV đăng ký dạy</a>
-    </div>
     <a href="#home" class="link" data-nav="home">Trang chủ</a>
     <a href="#khai-giang" class="link" data-nav="khai-giang">Khai giảng 12/2026</a>
-    <a href="#courses" class="link" data-nav="courses">Khóa học</a>
     <a href="#classes" class="link" data-nav="classes">Lớp đã &amp; đang mở</a>
     <a href="#teachers" class="link" data-nav="teachers">Đội ngũ giáo viên</a>
     <a href="#materials" class="link" data-nav="materials">Tài liệu học tập</a>
@@ -599,7 +618,7 @@
       <div class="hero-copy">
         <span class="eyebrow">Dự án Cống Hiến · Tiếng Nhật 0 đồng</span>
         <h1>Học tiếng Nhật miễn phí,<br>cùng <em>những người thầy có tâm</em></h1>
-        <p>CỐNG HIẾN tin rằng ước mơ chinh phục tiếng Nhật không nên dừng lại chỉ vì học phí. Chúng tôi kết nối những giáo viên giàu kinh nghiệm, sẵn sàng đứng lớp hoàn toàn miễn phí, với những học viên ham học và kỷ luật — để mỗi buổi học đều xứng đáng với tâm huyết của người dạy.</p>
+        <p>CỐNG HIẾN tin rằng ước mơ chinh phục tiếng Nhật không nên dừng lại chỉ vì học phí. Chúng tôi kết nối những giáo viên giàu kinh nghiệm, sẵn sàng đứng lớp hoàn toàn miễn phí, với những học viên ham học và kỷ luật — để mỗi buổi học đều xứng đáng với tâm huyết của người dạy. Và rồi, từ chính cộng đồng ấy, lan tỏa tinh thần thiện nguyện: chung tay giúp đỡ những hoàn cảnh khó khăn và các quỹ thiện nguyện của Nhà nước.</p>
         <div class="hero-ctas">
           <a href="#khai-giang" class="btn btn-maroon" data-nav="khai-giang">Khai giảng 16 lớp tháng 12/2026 →</a>
           <a href="#register-student" class="btn btn-ghost" data-nav="register-student">Đăng ký học ngay</a>
@@ -633,7 +652,7 @@
     <div class="wrap stat-row">
       <div class="stat-tile"><div class="num">100%</div><div class="lbl">Học phí — miễn phí toàn bộ, không thu bất kỳ khoản nào</div></div>
       <div class="stat-tile"><div class="num">N5 → N1</div><div class="lbl">Lộ trình đầy đủ theo khung trình độ JLPT</div></div>
-      <div class="stat-tile"><div class="num">Có tâm</div><div class="lbl">Giáo viên tình nguyện, có chứng chỉ &amp; kinh nghiệm</div></div>
+      <div class="stat-tile"><div class="num">Thiện nguyện</div><div class="lbl">Kêu gọi học viên chung tay giúp đỡ hoàn cảnh khó khăn và các quỹ của Nhà nước</div></div>
     </div>
   </div>
 
@@ -658,22 +677,32 @@
           <div><a href="#register-teacher" class="btn btn-ghost" data-nav="register-teacher">Đăng ký giảng dạy</a></div>
         </div>
       </div>
+      <div class="charity">
+        <div>
+          <span class="eyebrow">Mục đích thiện nguyện</span>
+          <h3>Học miễn phí, rồi cùng nhau cống hiến cho xã hội</h3>
+          <p>Cống hiến không chỉ dạy tiếng Nhật miễn phí. Dự án mong mỗi học viên, khi đã nhận được những giờ học tận tâm, sẽ tiếp tục lan tỏa điều tốt đẹp: đóng góp, dù chỉ một phần nhỏ, cho những hoàn cảnh khó khăn và các quỹ thiện nguyện do Nhà nước thành lập. Dự án không đứng giữa nhận tiền: học viên chuyển thẳng vào tài khoản của quỹ, hoàn toàn tự nguyện.</p>
+          <a href="#khai-giang" class="btn btn-primary" data-nav="khai-giang">Xem danh sách quỹ và số tài khoản →</a>
+        </div>
+        <ul>
+          <li><b>Quỹ “Vì người nghèo” (UB TW MTTQ Việt Nam)</b>Hỗ trợ hộ nghèo, xóa nhà tạm, nhà dột nát.</li>
+          <li><b>Hội Chữ thập đỏ Việt Nam</b>Cứu trợ thiên tai, người già neo đơn, bệnh nhân nghèo.</li>
+          <li><b>Quỹ Bảo trợ Trẻ em Việt Nam</b>Trẻ em mồ côi, khuyết tật, mắc bệnh hiểm nghèo.</li>
+          <li><b>Hoàn cảnh khó khăn cụ thể</b>Do thầy cô đề xuất hoặc đội ngũ quản lý tìm hiểu, xác minh rõ ràng.</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <div class="section alt">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow">Khóa học</span>
-        <h2>Các lớp đang triển khai</h2>
-        <p>Tám lớp học chia theo trình độ JLPT (N5 → N2) và khung giờ sáng, tối trong tuần.</p>
+        <span class="eyebrow">Lớp học</span>
+        <h2>24 lớp đã và đang mở</h2>
+        <p>8 lớp khai giảng từ tháng 9/2026 đang học, cùng 16 lớp mới khai giảng tháng 12/2026, chia theo trình độ JLPT (N5 → N2), có cả lớp buổi sáng và buổi tối theo giờ Việt Nam.</p>
       </div>
-      <div class="info-banner">
-        <span class="icon">📌</span>
-        <p><strong>8 lớp hiện tại đã đủ học viên</strong> và tạm ngừng nhận đăng ký. Các lớp mới sẽ được CỐNG HIẾN thông báo cập nhật ngay trên website này — bạn vẫn có thể đăng ký để được liên hệ ngay khi có lớp mới khai giảng.</p>
-      </div>
-      <div id="homeCoursePreview"></div>
-      <div style="margin-top:1.8rem;"><a href="#courses" class="btn btn-ghost" data-nav="courses">Xem chi tiết tất cả khóa học →</a></div>
+      <div class="cl-home" id="homeLevels"></div>
+      <div style="margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap;"><a href="#classes" class="btn btn-maroon" data-nav="classes">Xem cả 24 lớp →</a><a href="#khai-giang" class="btn btn-ghost" data-nav="khai-giang">Thông tin khai giảng 12/2026</a></div>
     </div>
   </div>
 </section>
@@ -741,23 +770,6 @@
   </div>
 </section>
 
-<!-- ============ COURSES ============ -->
-<section data-page="courses">
-  <div class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Khóa học</span>
-        <h2>Các lớp học đang triển khai</h2>
-        <p>Tám lớp học chia theo trình độ JLPT (N5 → N2), gồm khung giờ sáng và tối theo giờ Việt Nam. Chọn lớp phù hợp với trình độ hiện tại của bạn rồi đăng ký để được ưu tiên liên hệ cho đợt khai giảng tiếp theo.</p>
-      </div>
-      <div class="info-banner">
-        <span class="icon">📌</span>
-        <p><strong>Cả 8 lớp hiện tại đã đủ học viên</strong> và tạm ngừng nhận đăng ký. CỐNG HIẾN sẽ thông báo lịch khai giảng của các lớp mới ngay trên website này — hãy đăng ký để được liên hệ sớm nhất khi có lớp phù hợp với bạn.</p>
-      </div>
-      <div id="coursesFull"></div>
-    </div>
-  </div>
-</section>
 
 <!-- ============ REGISTER STUDENT ============ -->
 <section data-page="register-student">
@@ -775,7 +787,7 @@
           <li>Nguyện vọng học tiếng Nhật (mục tiêu, lý do bạn muốn học)</li>
           <li>Đường link Facebook cá nhân</li>
           <li>Địa chỉ email</li>
-          <li>Lớp bạn muốn đăng ký (xem tại trang Khóa học)</li>
+          <li>Lớp bạn muốn đăng ký (xem tại trang Lớp đã &amp; đang mở)</li>
         </ul>
 
         <div class="commit-box" style="margin-top:1.8rem;">
@@ -786,9 +798,9 @@
       <div class="register-panel">
         <span class="tag" style="background:var(--paper-alt);color:var(--ink-soft);border:1px solid var(--line);">Thông báo đăng ký</span>
         <h3 style="margin-top:.8rem;">Mỗi lớp có một link đăng ký riêng</h3>
-        <p>CỐNG HIẾN không dùng chung một form đăng ký cho tất cả các lớp, để tránh nhầm lẫn giữa các lớp và khung giờ khác nhau. Khi có lớp mới chuẩn bị khai giảng, lớp đó sẽ được thông báo ngay tại trang chủ và trang Khóa học, kèm đường link đăng ký riêng của lớp — bạn chỉ cần bấm vào đúng lớp mình muốn học để đăng ký.</p>
+        <p>CỐNG HIẾN không dùng chung một form đăng ký cho tất cả các lớp, để tránh nhầm lẫn giữa các lớp và khung giờ khác nhau. Khi có lớp mới chuẩn bị khai giảng, lớp đó sẽ được thông báo ngay tại trang chủ và trang Lớp đã &amp; đang mở, kèm đường link đăng ký riêng của lớp — bạn chỉ cần bấm vào đúng lớp mình muốn học để đăng ký.</p>
         <p style="margin-top:.9rem;">Hiện tại các lớp đang triển khai đã đủ học viên và tạm ngừng nhận đăng ký. Bạn chỉ có thể đăng ký khi thấy thông báo lớp mới trên website — hãy quay lại thường xuyên hoặc theo dõi Facebook Minh Dokkai để không bỏ lỡ.</p>
-        <a href="#courses" class="btn btn-ghost btn-block" data-nav="courses" style="margin-top:1rem;">Xem danh sách lớp hiện tại →</a>
+        <a href="#classes" class="btn btn-ghost btn-block" data-nav="classes" style="margin-top:1rem;">Xem danh sách 24 lớp →</a>
       </div>
     </div>
   </div>
@@ -835,10 +847,15 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Lớp học</span>
-        <h2>Các lớp đã và đang triển khai</h2>
-        <p>Danh sách các lớp học của CỐNG HIẾN, kèm thông tin giáo viên phụ trách. Đội ngũ giáo viên sẽ tiếp tục được cập nhật khi có thêm giáo viên tình nguyện tham gia.</p>
+        <h2>24 lớp đã và đang mở</h2>
+        <p>Chọn cấp độ và buổi học để xem các lớp tương ứng, kèm lịch học, giáo trình và đội ngũ giáo viên, trợ giảng.</p>
       </div>
-      <div id="classesTimeline"></div>
+      <div class="cl-filters">
+        <div class="cl-row" role="group" aria-label="Lọc theo cấp độ" id="flLevel"></div>
+        <div class="cl-row" role="group" aria-label="Lọc theo buổi" id="flSession"></div>
+      </div>
+      <p class="cl-count" id="clCount" aria-live="polite"></p>
+      <div class="cl-grid" id="classesTimeline"></div>
     </div>
   </div>
 </section>
@@ -913,13 +930,27 @@
       <h2 style="margin-top:.7rem;max-width:16ch;">CỐNG HIẾN — học để trưởng thành, dạy để cống hiến</h2>
       <p class="mission-quote" style="margin-top:1.8rem;">"CỐNG HIẾN là dự án dạy tiếng Nhật hoàn toàn miễn phí, ra đời từ một mong muốn giản dị: những người dạy có tâm sẽ đồng hành cùng các học viên ham học và chăm chỉ, để việc học ngoại ngữ không còn bị giới hạn bởi chi phí."</p>
 
-      <p style="margin-top:1.8rem;color:var(--ink);max-width:70ch;">Dự án hoạt động phi lợi nhuận, không thu bất kỳ khoản học phí nào. Giáo viên tham gia hoàn toàn trên tinh thần tự nguyện, chủ động sắp xếp thời gian giảng dạy phù hợp với công việc và cuộc sống riêng. Đổi lại, CỐNG HIẾN chỉ có một yêu cầu duy nhất với học viên: học nghiêm túc, đi học đầy đủ và trân trọng những giờ dạy miễn phí mà mình nhận được.</p>
+      <p style="margin-top:1.8rem;color:var(--ink);max-width:70ch;">Dự án hoạt động phi lợi nhuận, không thu bất kỳ khoản học phí nào. Giáo viên tham gia hoàn toàn trên tinh thần tự nguyện, chủ động sắp xếp thời gian giảng dạy phù hợp với công việc và cuộc sống riêng. Đổi lại, CỐNG HIẾN chỉ có một yêu cầu duy nhất với học viên: học nghiêm túc, đi học đầy đủ và trân trọng những giờ dạy miễn phí mà mình nhận được. Xa hơn, dự án kêu gọi cộng đồng học viên cùng đóng góp cho những hoàn cảnh khó khăn và các quỹ thiện nguyện do Nhà nước thành lập như Quỹ “Vì người nghèo”, Hội Chữ thập đỏ Việt Nam, Quỹ Bảo trợ Trẻ em Việt Nam.</p>
 
       <div class="value-grid">
         <div class="value-tile"><span class="jp-accent">縁</span><h4>Đồng hành</h4><p>Thầy và trò cùng nhau đi hết một lộ trình học, không chỉ dạy một buổi rồi thôi.</p></div>
         <div class="value-tile"><span class="jp-accent">誠</span><h4>Tận tâm</h4><p>Giáo viên chuẩn bị bài giảng nghiêm túc như với một lớp học thu phí.</p></div>
         <div class="value-tile"><span class="jp-accent">律</span><h4>Kỷ luật</h4><p>Học viên cam kết chuyên cần — điều kiện duy nhất để lớp học miễn phí tồn tại lâu dài.</p></div>
         <div class="value-tile"><span class="jp-accent">和</span><h4>Phi lợi nhuận</h4><p>Không học phí, không phụ thu, vận hành hoàn toàn bằng tinh thần tự nguyện.</p></div>
+      </div>
+      <div class="charity">
+        <div>
+          <span class="eyebrow">Mục đích thiện nguyện</span>
+          <h3>Học miễn phí, rồi cùng nhau cống hiến cho xã hội</h3>
+          <p>Cống hiến không chỉ dạy tiếng Nhật miễn phí. Dự án mong mỗi học viên, khi đã nhận được những giờ học tận tâm, sẽ tiếp tục lan tỏa điều tốt đẹp: đóng góp, dù chỉ một phần nhỏ, cho những hoàn cảnh khó khăn và các quỹ thiện nguyện do Nhà nước thành lập. Dự án không đứng giữa nhận tiền: học viên chuyển thẳng vào tài khoản của quỹ, hoàn toàn tự nguyện.</p>
+          <a href="#khai-giang" class="btn btn-primary" data-nav="khai-giang">Xem danh sách quỹ và số tài khoản →</a>
+        </div>
+        <ul>
+          <li><b>Quỹ “Vì người nghèo” (UB TW MTTQ Việt Nam)</b>Hỗ trợ hộ nghèo, xóa nhà tạm, nhà dột nát.</li>
+          <li><b>Hội Chữ thập đỏ Việt Nam</b>Cứu trợ thiên tai, người già neo đơn, bệnh nhân nghèo.</li>
+          <li><b>Quỹ Bảo trợ Trẻ em Việt Nam</b>Trẻ em mồ côi, khuyết tật, mắc bệnh hiểm nghèo.</li>
+          <li><b>Hoàn cảnh khó khăn cụ thể</b>Do thầy cô đề xuất hoặc đội ngũ quản lý tìm hiểu, xác minh rõ ràng.</li>
+        </ul>
       </div>
 
       <div class="teacher-card" style="margin-top:3rem;">
@@ -952,13 +983,13 @@
   <div class="wrap footer-grid">
     <div>
       <div class="footer-brand"><span class="jp-accent">献</span> CỐNG HIẾN</div>
-      <p style="max-width:34ch;color:rgba(255,255,255,.68);font-size:.92rem;">Dự án dạy tiếng Nhật hoàn toàn miễn phí — nơi những người dạy có tâm đồng hành cùng học viên ham học.</p>
+      <p style="max-width:34ch;color:rgba(255,255,255,.68);font-size:.92rem;">Dự án dạy tiếng Nhật hoàn toàn miễn phí — nơi những người dạy có tâm đồng hành cùng học viên ham học, và cùng nhau lan tỏa tinh thần thiện nguyện tới những hoàn cảnh khó khăn.</p>
     </div>
     <div>
       <h4>Điều hướng</h4>
       <ul>
-        <li><a href="#courses" data-nav="courses">Khóa học</a></li>
-        <li><a href="#classes" data-nav="classes">Lớp đã &amp; đang mở</a></li>
+        <li><a href="#khai-giang" data-nav="khai-giang">Khai giảng 12/2026</a></li>
+        <li><a href="#classes" data-nav="classes">Lớp đã &amp; đang mở (24 lớp)</a></li>
         <li><a href="#teachers" data-nav="teachers">Đội ngũ giáo viên</a></li>
         <li><a href="#materials" data-nav="materials">Tài liệu học tập</a></li>
         <li><a href="#about" data-nav="about">Giới thiệu dự án</a></li>
@@ -981,6 +1012,7 @@
 </footer>
 
 <div id="toast" role="status" aria-live="polite"></div>
+<script src="khaigiang-data.js"></script>
 
 <div id="kgDeck" hidden aria-label="Trình chiếu khai giảng">
   <div class="kg-stage"><div class="kg-track"></div></div>
@@ -1191,6 +1223,50 @@
     }).join("");
   }
 
+  /* ---------- 24 LỚP: 8 lớp kỳ 9/2026 + 16 lớp kỳ 12/2026 ---------- */
+  var LV = {N5:{name:"HARU",color:"var(--bamboo)"},N4:{name:"NATSU",color:"var(--indigo)"},N3:{name:"AKI",color:"var(--gold)"},N2:{name:"FUYU",color:"var(--maroon-700)"}};
+  function allClasses(){
+    var K = window.KG || {classes:[],levels:[],slots:{}};
+    var old = COURSES.map(function(c){
+      return {lv:c.code, name:c.name, session:c.session==="morning"?"sang":"toi", status:"Đang học", term:"Kỳ tháng 9/2026",
+        schedule:c.schedule, start:c.start, books:c.textbook, team:'<div class="cl-t"><span>Giáo viên</span><b>'+c.teacher+'</b></div>'};
+    });
+    var neu = K.classes.map(function(c){
+      var l = K.levels.filter(function(x){return x.code===c.lv;})[0]; var s = K.slots[c.slot];
+      var morning = c.slot==="5"||c.slot==="7";
+      return {lv:c.lv, name:c.name, session:morning?"sang":"toi", status:"Khai giảng "+l.start.split(", ")[1], term:"Kỳ tháng 12/2026",
+        schedule:(morning?"Sáng ":"Tối ")+l.days.join(" – ")+", "+s.vn+" (giờ VN) · "+s.jp+" (giờ Nhật)", start:l.start, books:l.books.map(function(b){return b[1];}).slice(0,3).join(" · "),
+        team:'<div class="cl-t"><span>Chủ nhiệm khối</span><b>'+c.head+'</b></div>'+c.d.map(function(x,i){return '<div class="cl-t"><span>'+l.days[i]+' · '+x.s+'</span><b>GV '+x.gv+'</b><em>TG '+(x.tg||"đang cập nhật")+'</em></div>';}).join("")};
+    });
+    return neu.concat(old);
+  }
+  var FL = {lv:"all", ss:"all"};
+  function renderAllClasses(){
+    var list = allClasses();
+    var lvBtns = [["all","Tất cả cấp độ"],["N5","N5 · HARU"],["N4","N4 · NATSU"],["N3","N3 · AKI"],["N2","N2 · FUYU"]];
+    var ssBtns = [["all","Cả sáng và tối"],["sang","☀️ Buổi sáng"],["toi","🌙 Buổi chiều, tối"]];
+    function btns(arr, key){ return arr.map(function(b){ var n = list.filter(function(c){ return b[0]==="all" || (key==="lv"?c.lv:c.session)===b[0]; }).length;
+      return '<button type="button" class="cl-chip'+(FL[key]===b[0]?' is-on':'')+'" data-f="'+key+'" data-v="'+b[0]+'" aria-pressed="'+(FL[key]===b[0])+'">'+b[1]+' <small>'+n+'</small></button>'; }).join(""); }
+    document.getElementById("flLevel").innerHTML = btns(lvBtns,"lv");
+    document.getElementById("flSession").innerHTML = btns(ssBtns,"ss");
+    var shown = list.filter(function(c){ return (FL.lv==="all"||c.lv===FL.lv) && (FL.ss==="all"||c.session===FL.ss); });
+    var order = {N5:0,N4:1,N3:2,N2:3};
+    shown.sort(function(a,b){ return order[a.lv]-order[b.lv] || ((b.term.indexOf("12/")>=0)-(a.term.indexOf("12/")>=0)) || a.name.localeCompare(b.name); });
+    document.getElementById("clCount").textContent = "Đang hiển thị "+shown.length+" / "+list.length+" lớp";
+    document.getElementById("classesTimeline").innerHTML = shown.map(function(c){
+      var isNew = c.term.indexOf("12/2026")>=0;
+      return '<article class="cl-card" style="--lvl:'+LV[c.lv].color+'"><header><span class="kg-chip">'+c.lv+'</span><h3>Lớp '+c.name+'</h3><span class="cl-st'+(isNew?' new':'')+'">'+c.status+'</span></header>'+
+        '<p class="cl-meta">'+c.term+' · '+c.schedule+'</p><p class="cl-meta"><b>Giáo trình:</b> '+c.books+'</p><div class="cl-team">'+c.team+'</div></article>';
+    }).join("") || '<p class="cl-count">Không có lớp nào khớp bộ lọc.</p>';
+    var hl = document.getElementById("homeLevels");
+    if(hl) hl.innerHTML = ["N5","N4","N3","N2"].map(function(code){ var n=list.filter(function(c){return c.lv===code;}).length;
+      return '<a href="#classes" class="cl-lv" data-lv="'+code+'" style="--lvl:'+LV[code].color+'"><b>'+code+' · '+LV[code].name+'</b><span>'+n+' lớp · sáng và tối</span></a>'; }).join("");
+  }
+  document.addEventListener("click", function(e){
+    var b = e.target.closest(".cl-chip"); if(b){ FL[b.getAttribute("data-f")] = b.getAttribute("data-v"); renderAllClasses(); return; }
+    var a = e.target.closest(".cl-lv"); if(a){ FL.lv = a.getAttribute("data-lv"); FL.ss = "all"; renderAllClasses(); }
+  });
+
   function materialRow(m){
     var action = (m.links && m.links.length)
       ? m.links.map(function(l){
@@ -1234,9 +1310,7 @@
     );
   }
 
-  document.getElementById("coursesFull").innerHTML = renderCourseGroups();
-  document.getElementById("homeCoursePreview").innerHTML = renderCourseGroups();
-  document.getElementById("classesTimeline").innerHTML = renderClassesTimeline();
+  renderAllClasses();
   document.getElementById("materialsList").innerHTML = MATERIALS.map(materialRow).join("");
   document.getElementById("teacherList").innerHTML = TEACHERS.map(teacherRow).join("");
 
@@ -1309,7 +1383,6 @@
   showPage(currentPageFromHash(), true);
 })();
 </script>
-<script src="khaigiang-data.js"></script>
 <script src="khaigiang.js"></script>
 <script>new MutationObserver(function(){document.querySelectorAll('.stack td:not([data-l])').forEach(function(c){var i=0,p=c;while((p=p.previousElementSibling))i+=p.colSpan;var t=c.closest('table');c.dataset.l=(t&&t.rows[0]&&t.rows[0].cells[i])?t.rows[0].cells[i].textContent:'';});}).observe(document,{childList:true,subtree:true});</script>
 </body>
