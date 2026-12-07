@@ -95,7 +95,7 @@
     out.push(S("",'<p class="kg-kicker">Cách thức tổ chức lớp học</p><h2>Hình thức học</h2><div class="kg-slots">'+cl.map(function(c){return '<div><b>Lớp '+esc(c.name)+'</b><span>'+esc(daysTxt(l))+'</span><span>'+esc(slotTxt(c))+'</span></div>';}).join("")+'</div>'+
       '<ul class="kg-rules"><li><b>Học trực tuyến qua Google Meet</b> theo đúng lịch cố định mỗi tuần.</li><li><b>Một đường link cố định</b> cho cả khóa, được gửi trong nhóm lớp. Không chia sẻ link ra bên ngoài.</li><li><b>Tắt mic khi không phát biểu.</b> Muốn phát biểu, hãy giơ tay và chỉ bật mic khi được giáo viên gọi tên.</li></ul>', who));
     cl.forEach(function(c){
-      out.push(S("",'<p class="kg-kicker">Đội ngũ giáo viên và trợ giảng</p><h2>Lớp '+esc(c.name)+'</h2><p class="kg-sub">'+esc(daysTxt(l))+' · '+esc(slotTxt(c))+' · Chủ nhiệm khối: '+esc(c.head)+'</p><div class="kg-teach">'+
+      out.push(S("",'<p class="kg-kicker">Đội ngũ giáo viên và trợ giảng</p><h2>Lớp '+esc(c.name)+'</h2><p class="kg-sub">'+esc(daysTxt(l))+' · '+esc(slotTxt(c))+'</p><p class="kg-head">Chủ nhiệm khối: <b>'+esc(c.head)+'</b></p><div class="kg-teach">'+
         c.d.map(function(x,i){return '<div><span class="kg-day">'+esc(l.days[i])+'</span><b>'+esc(x.s)+'</b><p class="kg-gv">GV '+esc(x.gv)+'</p><p class="kg-tg">Trợ giảng: '+esc(x.tg||"Đang cập nhật")+'</p></div>';}).join("")+
         '</div><p>Trợ giảng đồng hành suốt khóa: trả lời thắc mắc, nhắc nhở học viên tham gia đúng quy định của lớp và hướng dẫn thêm cho bạn nào chưa hiểu bài.</p>', who));
     });

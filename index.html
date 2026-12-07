@@ -211,6 +211,18 @@
   .hero-copy p{color:var(--ink);font-size:1.08rem;max-width:52ch;}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.7rem;}
   .hero-art{position:relative;aspect-ratio:1/1;max-width:480px;margin-inline:auto;}
+  @media (max-width:760px){
+    .hero{padding-block:1.6rem 2.4rem;}
+    .hero-grid{grid-template-columns:1fr;gap:.6rem;}
+    .hero-art{order:-1;width:min(56vw,220px);}
+    .hero h1{font-size:clamp(1.9rem,8.4vw,2.4rem);margin-block:.5rem .8rem;}
+    .hero h1 br{display:none;}
+    .stat-tile{padding:1rem 1.1rem;}.stat-tile .num{font-size:1.5rem;}
+    .hero-copy p{font-size:1rem;}
+    .hero-ctas{flex-direction:column;align-items:stretch;}
+    .hero-ctas .btn{width:100%;}
+    .stat-row{margin-top:2rem;}
+  }
   .petal{position:absolute;opacity:.85;animation:drift 9s ease-in-out infinite;}
   @keyframes drift{
     0%{transform:translateY(0) rotate(0deg);}
@@ -539,6 +551,7 @@
   .kg-kicker{font-size:24px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon-700)}
   .kg-lead{font-size:36px;color:var(--ink-deep);font-family:var(--font-display);font-style:italic}
   .kg-sub{font-size:28px;color:var(--ink-soft)}
+  .kg-head{font-size:32px;color:var(--maroon-700);margin-top:-8px}.kg-head b{font-weight:800;color:var(--maroon-700);background:var(--maroon-100);padding:2px 16px;border-radius:999px}
   .kg-slide footer{display:flex;justify-content:space-between;padding:18px 110px 26px 120px;font-size:20px;color:var(--ink-soft);border-top:1px solid var(--line)}
   .kg-cover{background:linear-gradient(135deg,var(--maroon-700),var(--maroon-900));color:#fff}
   .kg-cover h1,.kg-cover .kg-lead{color:#fff}.kg-cover .kg-kicker{color:var(--sakura)}.kg-cover footer{color:rgba(255,255,255,.6);border-color:rgba(255,255,255,.15)}
@@ -625,7 +638,6 @@
         <p>CỐNG HIẾN tin rằng ước mơ chinh phục tiếng Nhật không nên dừng lại chỉ vì học phí. Chúng tôi kết nối những giáo viên giàu kinh nghiệm, sẵn sàng đứng lớp hoàn toàn miễn phí, với những học viên ham học và kỷ luật — để mỗi buổi học đều xứng đáng với tâm huyết của người dạy. Và rồi, từ chính cộng đồng ấy, lan tỏa tinh thần thiện nguyện: chung tay giúp đỡ những hoàn cảnh khó khăn và các quỹ thiện nguyện của Nhà nước.</p>
         <div class="hero-ctas">
           <a href="#khai-giang" class="btn btn-maroon" data-nav="khai-giang">Khai giảng 16 lớp tháng 12/2026 →</a>
-          <a href="#register-student" class="btn btn-ghost" data-nav="register-student">Đăng ký học ngay</a>
           <a href="#register-teacher" class="btn btn-ghost" data-nav="register-teacher">Tôi muốn dạy tình nguyện</a>
         </div>
       </div>
@@ -672,7 +684,7 @@
           <span class="tag maroon">Gửi các bạn học viên</span>
           <h3>Đừng để học phí là lý do bạn dừng lại</h3>
           <p>Nếu bạn từng ngần ngại học tiếng Nhật vì chi phí, hoặc đã bỏ dở giữa chừng vì thiếu người đồng hành — CỐNG HIẾN ở đây vì bạn. Điều duy nhất chúng tôi mong ở học viên là sự nghiêm túc: đi học đầy đủ, chăm chỉ luyện tập và trân trọng công sức của người đứng lớp. Đổi lại, bạn có một lộ trình bài bản từ N5 đến N1 cùng một cộng đồng luôn sẵn sàng hỗ trợ.</p>
-          <div><a href="#register-student" class="btn btn-maroon" data-nav="register-student">Đăng ký học viên</a></div>
+          <div><a href="#classes" class="btn btn-maroon" data-nav="classes">Xem các lớp đang mở</a></div>
         </div>
         <div class="call-card">
           <span class="tag gold">Gửi các thầy cô</span>

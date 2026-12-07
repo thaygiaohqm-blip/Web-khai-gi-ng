@@ -1,6 +1,6 @@
 /* Dữ liệu buổi khai giảng kỳ tháng 12/2026 – tháng 7/2027.
-   Phân công GV/TG lấy theo ankipan.net (Lớp → Phân công) ngày 07/12/2026,
-   tên hiển thị đối chiếu với file "Phân bổ đội ngũ giáo viên". Sửa ở đây là web và trình chiếu tự cập nhật. */
+   Môn học theo từng thứ lấy theo ankipan.net (Lớp → Phân công); giáo viên, trợ giảng lấy theo
+   file "Phân bổ đội ngũ giáo viên" (cập nhật 07/12/2026). Sửa ở đây là web và trình chiếu tự cập nhật. */
 window.KG = {
   term: "Kỳ tháng 12/2026 – tháng 7/2027",
   exam: "kỳ thi JLPT tháng 7/2027",
@@ -67,12 +67,12 @@ window.KG = {
       {s:"Ngữ pháp", gv:"Vạn Trúc", tg:"Duyên Phạm"},
       {s:"Đọc hiểu, Nghe hiểu", gv:"Phương Thảo", tg:"Nguyễn Thị Thu Huyền"}]},
     {lv:"N5", name:"N5 HARU 4", slot:"4", head:"Lê Trang", d:[
-      {s:"Từ vựng", gv:"Loan Nguyễn", tg:"Bảo Anh"},
+      {s:"Từ vựng", gv:"Loan Xoăn", tg:"Bảo Anh"},
       {s:"Ngữ pháp", gv:"Lệ Cúc", tg:"Đỗ Xuân Tốt"},
       {s:"Đọc hiểu", gv:"Nguyễn Hồng Phượng", tg:"Khưu Gia Lập"}]},
     {lv:"N5", name:"N5 HARU 6", slot:"6", head:"Lê Trang", d:[
       {s:"Chữ Hán, Từ vựng", gv:"Thu Huyền", tg:"Thu Huyền Trần"},
-      {s:"Đọc hiểu, Nghe hiểu", gv:"Lê Hoa", tg:"Bùi May"},
+      {s:"Đọc hiểu, Nghe hiểu", gv:"Lê Hoa", tg:"May"},
       {s:"Ngữ pháp", gv:"Cao Tuấn", tg:"Bùi Hằng"}]},
     {lv:"N4", name:"N4 NATSU 5", slot:"5", head:"Ngọc Tâm", d:[
       {s:"Chữ Hán, Từ vựng", gv:"Nguyễn Tiêu Nhất Duy", tg:"Thùy Dung"},
@@ -83,29 +83,29 @@ window.KG = {
       {s:"Từ vựng, Chữ Hán", gv:"Hạnh Sang", tg:"Chu Dung"},
       {s:"Đọc hiểu, Nghe hiểu", gv:"Ngô Thủy", tg:"Chu Dung"}]},
     {lv:"N4", name:"N4 NATSU 4", slot:"4", head:"Thùy Dung", d:[
-      {s:"Đọc hiểu, Nghe hiểu", gv:"Bảo Minh", tg:"Hà Hạnh"},
-      {s:"Ngữ pháp", gv:"Phạm Nụ", tg:"Dương Trúc"},
+      {s:"Đọc hiểu, Nghe hiểu", gv:"Bảo Minh", tg:"Hà Hạnh, Dương Trúc"},
+      {s:"Ngữ pháp", gv:"Nụ", tg:"Dương Trúc"},
       {s:"Chữ Hán, Từ vựng", gv:"Phố Nguyễn", tg:"Ngô Thị Anh"}]},
     {lv:"N4", name:"N4 NATSU 6", slot:"6", head:"Thùy Dung", d:[
       {s:"Đọc hiểu, Nghe hiểu", gv:"Lê Hoa", tg:"Nguyễn Hiền"},
-      {s:"Ngữ pháp", gv:"Trâm", tg:"Ngân Phạm"},
+      {s:"Ngữ pháp", gv:"Trâm", tg:"Ngân Nhí"},
       {s:"Từ vựng, Chữ Hán", gv:"Mỹ Ngọc", tg:"Trang Quách"}]},
     {lv:"N3", name:"N3 AKI 5", slot:"5", head:"Hoài Linh", d:[
-      {s:"Từ vựng, Kaiwa", gv:"Như Quỳnh", tg:"Hà Nhật, Ngọc Hoàn"},
-      {s:"Đọc hiểu, Nghe hiểu", gv:"Đoàn Hường", tg:"Mỹ Hạnh"},
+      {s:"Từ vựng", gv:"Như Quỳnh", tg:"Ngọc Hoàn"},
+      {s:"Đọc hiểu, Nghe hiểu", gv:"Thu Hường", tg:"Mỹ Hạnh"},
       {s:"Chữ Hán, Ngữ pháp", gv:"Trần Gấm", tg:"Mỹ Hạnh"}]},
     {lv:"N3", name:"N3 AKI 7", slot:"7", head:"Hoài Linh", d:[
-      {s:"Từ vựng, Kaiwa", gv:"Bùi Thảo", tg:"Diệu Liên"},
+      {s:"Từ vựng", gv:"Thảo Thảo", tg:"Phương Thảo"},
       {s:"Chữ Hán, Ngữ pháp", gv:"Phúc Hiển", tg:"Bé Hoan"},
       {s:"Đọc hiểu, Nghe hiểu", gv:"Hoài Linh", tg:"Xuân Nguyệt"}]},
     {lv:"N3", name:"N3 AKI 4", slot:"4", head:"Hoàng Quỳnh", d:[
       {s:"Chữ Hán, Ngữ pháp", gv:"Phạm Giang", tg:"Bé Hoan"},
       {s:"Đọc hiểu, Nghe hiểu", gv:"Anh Đào", tg:"Bùi Thị Hằng"},
-      {s:"Từ vựng, Kaiwa", gv:"Nguyệt Nguyễn", tg:"Nguyễn Huyền"}]},
+      {s:"Từ vựng", gv:"Nguyệt Nguyễn", tg:"Yến Yến"}]},
     {lv:"N3", name:"N3 AKI 6", slot:"6", head:"Hoàng Quỳnh", d:[
-      {s:"Từ vựng, Kaiwa", gv:"Đỗ Đức Duy", tg:"Dương Hà, Ngân Phạm"},
+      {s:"Từ vựng", gv:"Đỗ Đức Duy", tg:"Ngân Nhí, Dương Hà"},
       {s:"Đọc hiểu, Nghe hiểu", gv:"Đỗ Thị Thúy", tg:"Dương Hà"},
-      {s:"Chữ Hán, Ngữ pháp", gv:"Ưng Thu Nguyệt", tg:"MT Tiên, Fon Gen"}]},
+      {s:"Chữ Hán, Ngữ pháp", gv:"Ưng Thu Nguyệt", tg:"MT Tiên"}]},
     {lv:"N2", name:"N2 FUYU 5", slot:"5", head:"Nguyễn Liên", d:[
       {s:"Đọc hiểu", gv:"Kiều Anh", tg:"Mỹ Trang"},
       {s:"Chữ Hán, Ngữ pháp", gv:"Hồng Nhung", tg:"Ngọc Hoàn"},
@@ -119,8 +119,8 @@ window.KG = {
       {s:"Chữ Hán", gv:"Nam Nguyễn", tg:"Nguyễn Hiền"},
       {s:"Từ vựng, Nghe hiểu", gv:"Kim Phụng", tg:"Phạm Giang"}]},
     {lv:"N2", name:"N2 FUYU 6", slot:"6", head:"Lê Hoa", d:[
-      {s:"Chữ Hán, Ngữ pháp", gv:"Phương Chi", tg:"Anh Đào, Yuki"},
-      {s:"Đọc hiểu", gv:"Thu Hằng", tg:"Yuki"},
-      {s:"Từ vựng, Nghe hiểu", gv:"Yến", tg:"Minh Ngọc, Yuki"}]}
+      {s:"Chữ Hán, Ngữ pháp", gv:"Phương Chi (từ tháng 2/2027: cô Anh Đào)", tg:"Anh Đào"},
+      {s:"Đọc hiểu", gv:"Thu Hằng", tg:"Kim Dung"},
+      {s:"Từ vựng, Nghe hiểu", gv:"Thu Hằng", tg:"Minh Ngọc"}]}
   ]
 };
